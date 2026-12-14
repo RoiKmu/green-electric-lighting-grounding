@@ -5,6 +5,7 @@ export const ROUTES = {
   ABOUT: '/about',
   CONTACT: '/contact',
   PRODUCTS: '/products',
+  PARTNER_CONSULTANT: '/partner-consultant',
 } as const;
 
 export const PRODUCT_CATEGORY_ROUTES = {

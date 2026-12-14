@@ -10,6 +10,7 @@ const staticPages = [
   '/products/materials',
   '/about',
   '/contact',
+  '/partner-consultant',
   '/projects',
   '/projects/petrochemical',
   '/projects/power-energy',
@@ -48,7 +49,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     staticPages.map(page => {
       let priority = 0.8
       if (page === '') priority = 1.0
-      else if (page === '/about' || page === '/contact') priority = 0.9
+      else if (page === '/about' || page === '/contact' || page === '/partner-consultant') priority = 0.9
       else if (page === '/products' || page === '/projects') priority = 0.9
 
       return {

@@ -14,7 +14,8 @@
     "transportation": "Transportation",
     "transportationDesc": "Zero-interruption operation for cross-border HSR and heavy-haul railways",
     "infrastructure": "Infrastructure",
-    "infrastructureDesc": "System-level protection for commercial centers, stadiums, and data centers"
+    "infrastructureDesc": "System-level protection for commercial centers, stadiums, and data centers",
+    "partner": "Partner With Us"
   },
   "footer": {
     "companyName": "Wuxi Green Electric Equipment Co., Ltd.",
@@ -44,6 +45,7 @@
     "companyLinks": {
       "aboutUs": "About Us",
       "contact": "Contact",
+      "partner": "Partner With Us",
       "sitemap": "Sitemap"
     }
   },
@@ -764,6 +766,194 @@
     "intro3": "As a leading {aboutLink}, Green Electric supplies this {productNameLower} to global EPC contractors and infrastructure projects.",
     "manufacturedIn": "Manufactured in compliance with {standard}, ",
     "availableIn": "Available in {size}, "
+  },
+  "partnerConsultant": {
+    "hero": {
+      "badge": "Regional Spec-in Advisor Programme",
+      "title": "Your EPC contacts, turned into project income",
+      "subtitle": "We are not looking for another distributor. We are looking for individuals in the UAE, Saudi Arabia, Germany, Singapore and Malaysia who can put a compliant lightning protection and earthing supplier in front of owners and consultants — and earn on the specification, not on the shipment.",
+      "primaryCta": "Message our Technical Director",
+      "secondaryCta": "Tell us about your market",
+      "note": "A 15-minute call. A personal advisory agreement — no company contract, no stock, no exclusivity paperwork at the start."
+    },
+    "looking": {
+      "badge": "Who we are looking for",
+      "title": "People with project access, not companies with warehouses",
+      "description": "These are the roles we mean. If you recognise yourself in one of them, that is enough to start a conversation.",
+      "roles": [
+        {
+          "title": "Business development and technical sales",
+          "description": "You already sell switchgear, distribution equipment or lightning protection materials into EPC projects, and you know which consultant signs off the earthing design."
+        },
+        {
+          "title": "Procurement and sourcing leads",
+          "description": "You are in the room when approved-vendor-lists are discussed, and you can tell when a project is about to shortlist grounding materials."
+        },
+        {
+          "title": "EPC project coordinators",
+          "description": "You see the tender package before submittals close, and you know who holds technical approval on the owner side."
+        },
+        {
+          "title": "Consultancy owners and partners",
+          "description": "You review or approve lightning protection and earthing designs for owners, and you want a documented supplier standing behind the drawings."
+        }
+      ],
+      "notThis": {
+        "title": "What this programme is not",
+        "items": [
+          "Not a distributor or general agency appointment — no exclusivity to sign on day one",
+          "No stock, no minimum order, no import licence or local office required",
+          "Not a lead-list job — we pay for verifiable owner and consultant contacts on live projects",
+          "Not commission on forwarded names with no context behind them"
+        ]
+      }
+    },
+    "how": {
+      "badge": "How it works",
+      "title": "Three steps, and the first one is deliberately small",
+      "steps": [
+        {
+          "number": "01",
+          "title": "Intro call and a background check",
+          "description": "Fifteen minutes on the projects in front of you right now. We verify your EPC or consultancy background ourselves before anything is agreed — it protects both sides."
+        },
+        {
+          "number": "02",
+          "title": "A paid trial on one live project",
+          "description": "You give us the owner and consultant side of one project: roles, decision makers, how the technical approval actually gets signed. We confirm the contacts independently and pay an advisory fee for that first project."
+        },
+        {
+          "number": "03",
+          "title": "Regional Spec-in Advisor",
+          "description": "If the trial holds, we sign a personal NDA and an advisory fee agreement. You are paid at defined milestones as our materials move into owner lists, approved-vendor submissions and project specifications."
+        }
+      ],
+      "note": "Fees are agreed per project and per market, in writing, before any work starts. We deliberately do not publish a commission table — yours is quoted after we know which projects you can actually reach."
+    },
+    "support": {
+      "badge": "What we hand you",
+      "title": "Everything you need to be credible in the room",
+      "description": "You introduce. We do the technical work that makes the introduction convert.",
+      "items": [
+        {
+          "title": "Standards pack",
+          "description": "IEC 62305 design guidance, IEC 62561 and UL 467 product conformity, IEEE 80 practice documents — formatted so you can hand them straight to a consultant."
+        },
+        {
+          "title": "Third-party test reports",
+          "description": "Independent test certificates for copper-bonded rods, exothermic weld coupons and electrodes, not internal self-declarations."
+        },
+        {
+          "title": "Factory evidence",
+          "description": "Production footage of the copper-clad steel rod lines and weld moulds, plus a live video walkthrough with our engineers when a client wants to see before they commit."
+        },
+        {
+          "title": "Approved-vendor-list support",
+          "description": "Documentation packages and previous submissions for Saudi Aramco SAES and comparable owner AVL processes."
+        },
+        {
+          "title": "A direct technical line",
+          "description": "WhatsApp access to our technical director, so an engineering question gets answered before you leave the client site."
+        },
+        {
+          "title": "Win-path case notes",
+          "description": "How a Middle East data-centre grounding package moved from consultant approval to award, step by step, with the documents that were asked for at each stage."
+        }
+      ]
+    },
+    "why": {
+      "badge": "Why we work with individuals",
+      "title": "A name is worth more than a shipment record",
+      "points": [
+        {
+          "title": "People beat customs data",
+          "description": "A bill of lading tells you what shipped last year. A person in the room tells you who signs the earthing approval next quarter."
+        },
+        {
+          "title": "Small commitment, real signal",
+          "description": "One project trial costs a modest advisory fee and thirty minutes of your time. Both sides learn something before anyone signs exclusivity."
+        },
+        {
+          "title": "Your relationships stay yours",
+          "description": "We approach the contacts you give us only with your say-so, and we record which consultant and which owner came through you."
+        },
+        {
+          "title": "Compliance is our job, not yours",
+          "description": "You open the door. We produce the technical submittal, the test evidence and the consultant presentation."
+        }
+      ]
+    },
+    "markets": {
+      "badge": "Where we are building",
+      "title": "Five markets, worked one at a time",
+      "description": "We would rather have two advisors who convert in one country than twenty names on a spreadsheet.",
+      "regions": [
+        {
+          "name": "United Arab Emirates",
+          "note": "Data centres, mixed-use towers, distribution networks"
+        },
+        {
+          "name": "Saudi Arabia",
+          "note": "Vision projects, petrochemical, Aramco-adjacent AVL work"
+        },
+        {
+          "name": "Germany",
+          "note": "Industrial plants, rail, building services consultancy"
+        },
+        {
+          "name": "Singapore",
+          "note": "Regional EPC headquarters, semiconductor and utility projects"
+        },
+        {
+          "name": "Malaysia",
+          "note": "Power generation, solar farms, industrial estates"
+        }
+      ],
+      "sectorsTitle": "Sectors we are asked into most",
+      "sectors": [
+        "Electrical distribution and switchgear",
+        "Lightning protection and earthing contractors",
+        "EPC contractors",
+        "Engineering consultancies",
+        "Data centres, power and energy"
+      ]
+    },
+    "faq": {
+      "badge": "Before you reply",
+      "title": "Questions people ask us first",
+      "items": [
+        {
+          "question": "Do I need a company to take part?",
+          "answer": "No. The advisor agreement is signed with you as an individual, under NDA. A registered company can join too, but it is not a requirement."
+        },
+        {
+          "question": "Do I have to buy stock or handle import?",
+          "answer": "No. Supply, logistics and customs stay with us. Your side of the deal is access and context, not inventory."
+        },
+        {
+          "question": "Is the territory exclusive?",
+          "answer": "Not at the start. Exclusivity is only discussed after repeated verified projects in the same market, and it is written into the agreement if we get there."
+        },
+        {
+          "question": "What actually counts as a paid milestone?",
+          "answer": "A verified owner or consultant contact on a live project, an approved-vendor-list submission we file using your information, or our materials being written into a specification. Which milestones pay what is agreed in writing before you do anything."
+        },
+        {
+          "question": "How do you check that a list is real?",
+          "answer": "Independently, before we accept it. We look at the company, the role and the project the contact is attached to. A contact we cannot verify is not billed."
+        },
+        {
+          "question": "I already work with another grounding brand — can I still join?",
+          "answer": "Yes, as long as you are not under a written exclusivity obligation to them. Tell us what you already carry; it changes which projects make sense to push."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Do you know who signs the earthing approval on next quarter's project?",
+      "description": "Send us one live project. Within a week we will tell you whether those contacts are usable and what the advisory terms look like.",
+      "primary": "Message our Technical Director on WhatsApp",
+      "secondary": "Send your enquiry"
+    }
   },
   "common": {
     "loading": "Loading...",

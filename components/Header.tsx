@@ -106,6 +106,15 @@ export default function Header() {
               </div>
               
               <div className="h-6 w-px bg-industrial-700"></div>
+
+              <div className="nav-link relative group px-8">
+                <Link href="/partner-consultant" className="text-industrial-300 hover:text-green-electric-400 font-medium transition-colors duration-300 py-2 block text-center">
+                  {t('partner')}
+                </Link>
+                <span className="absolute bottom-0 start-0 w-0 h-0.5 bg-green-electric-400 transition-all duration-300 group-hover:w-full"></span>
+              </div>
+
+              <div className="h-6 w-px bg-industrial-700"></div>
             </div>
           </div>
 

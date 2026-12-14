@@ -108,6 +108,10 @@ export default function Footer() {
                   {t('companyLinks.contact')}
                 </Link>
                 <span>|</span>
+                <Link href="/partner-consultant" className="hover:text-green-electric-400 transition-colors">
+                  {t('companyLinks.partner')}
+                </Link>
+                <span>|</span>
                 <a href="/sitemap.xml" className="hover:text-green-electric-400 transition-colors" target="_blank">
                   {t('companyLinks.sitemap')}
                 </a>
